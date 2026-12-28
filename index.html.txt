@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🌦️ Weather App</h1>
+            <p>Check weather conditions around the world</p>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="cityInput"
+                placeholder="Enter city name...">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="message" role="status"></p>
+
+        <section class="weather-card">
+            <h2 id="cityName">Search a city</h2>
+            <p id="country">Weather Forecast</p>
+
+            <div class="weather-icon" id="weatherIcon">🌤️</div>
+
+            <h1 id="temperature">--°C</h1>
+            <h3 id="condition">Waiting for weather data</h3>
+
+            <div class="details">
+                <div class="detail">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail">
+                    <span>🌬️</span>
+                    <p>Wind Speed</p>
+                    <h3 id="wind">-- km/h</h3>
+                </div>
+
+                <div class="detail">
+                    <span>🌡️</span>
+                    <p>Feels Like</p>
+                    <h3 id="feels">--°C</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="forecast">
+            <h2>5-Day Forecast</h2>
+            <div id="forecastList" class="forecast-list">
+                <p>Search a city to see the forecast.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Weather data provided by Open-Meteo</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
